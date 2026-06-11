@@ -228,9 +228,9 @@ CACHE_TTL=3600
 
 ## Author
 
-**Killol Rajgor** — MS Computer Science, Northeastern University
+**Vidhi Babariya** — MS Computer Science, Stevens Institute of Technology
 
-[LinkedIn](https://www.linkedin.com/in/killol-rajgor) · [GitHub](https://github.com/Killol392) · [Portfolio](https://killolrajgorportfolio.vercel.app)
+[LinkedIn](https://www.linkedin.com/in/vidhi-babariya/) · [GitHub](https://github.com/Vid-02) · [Portfolio](https://vidhibabariya.vercel.app)
 
 ---
 
